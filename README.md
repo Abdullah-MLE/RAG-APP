@@ -46,3 +46,15 @@ cp .env.example .env
 3. Add your API key and other settings there (for example: `OPENAI_API_KEY=your_key_here`).
 
 That's it! You're ready to use the project.
+
+---
+(Optional) Setup you command line interface for better readability
+```
+export PS1="\[\033[01;32m\]\u@\h:\w\n\[\033[00m\]\$ "
+conda activate rag-app
+```
+
+Run the FastAPI server
+```
+$ uvicorn main:app --reload --host 0.0.0.0 --port 5000
+```
