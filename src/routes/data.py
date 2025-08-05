@@ -38,12 +38,11 @@ async def upload_data(
             status_code=status.HTTP_400_BAD_REQUEST,
             content={
                     "message": result_signal,
-                    "state": is_valid
-                    }
+                   }
         )
     
     # Generate a unique filename for the uploaded file
-    file_path = data_controller.generate_unique_filename(orig_filename=file.filename, project_id=project_id)
+    file_path, file_id = data_controller.generate_unique_filepath(orig_filename=file.filename, project_id=project_id)
 
     # Open the file asynchronously in write-binary mode
     try:
@@ -59,7 +58,6 @@ async def upload_data(
             status_code=status.HTTP_400_BAD_REQUEST,
             content={
                     "message": ResponseStatus().FILE_UPLOAD_FAILED.value,
-                    "state": is_valid
                     }
         )
     
@@ -67,8 +65,8 @@ async def upload_data(
     return JSONResponse(
         content={
             "message": result_signal,
-            "state": is_valid
-                }
+            "file_id": file_id
+        }
     )
 
     

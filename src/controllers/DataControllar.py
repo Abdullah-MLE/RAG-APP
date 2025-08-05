@@ -41,7 +41,7 @@ class DataController(BaseController):
 
 
     # Function to generate a unique filename for the uploaded file
-    def generate_unique_filename(self, orig_filename: str, project_id: str):
+    def generate_unique_filepath(self, orig_filename: str, project_id: str):
 
         # Generate a random unique string to use in the filename
         random_key = self.generate_unique_string()
@@ -61,7 +61,7 @@ class DataController(BaseController):
             new_file_path = os.path.join(project_path, random_key + "_" + cleaned_filename)
 
         # Return the final unique file path
-        return new_file_path
+        return new_file_path, random_key + "_" + cleaned_filename
 
 
     def get_clean_file_name(self, orig_file_name: str):
