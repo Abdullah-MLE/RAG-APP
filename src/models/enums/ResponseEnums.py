@@ -12,3 +12,6 @@ class ResponseStatus(Enum):
     FILE_SIZE_EXCEEDED = f"File size exceeds the limit."
     FILE_UPLOADE_SUCCESS = "File uploaded successfully."
     FILE_UPLOAD_FAILED = "File upload failed."
+    
+    PROCSSING_SUCCESS = "processing_success"
+    PROCSSING_FAILED = "processing_failed"

@@ -1,5 +1,5 @@
-# Import BaseSettings from pydantic_settings to help manage app settings from environment variables
-from pydantic_settings import BaseSettings, SettingsConfigDict
+# Import BaseSettings from pydantic_settings to help get the app settings from environment file .env
+from pydantic_settings import BaseSettings
 
 # Define a class to store all app settings
 class settings(BaseSettings):

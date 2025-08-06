@@ -10,8 +10,8 @@ import os
 class ProjectController(BaseController):
 
     def __init__(self):
-        # Call the __init__ method of the BaseController class
-        # to initialize the parent and make all its variables available in DataController.
+        
+        # Initialize parent controller
         super().__init__()
 
     # Gets or creates the directory path for a given project ID and returns it.

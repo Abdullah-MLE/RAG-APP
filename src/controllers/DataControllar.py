@@ -16,8 +16,8 @@ import os, re
 
 class DataController(BaseController):
     def __init__(self):
-        # Call the __init__ method of the BaseController class
-        # to initialize the parent and make all its variables available in DataController.
+
+        # Initialize parent controller
         super().__init__()
 
         # Variable to convert from MB to bytes
