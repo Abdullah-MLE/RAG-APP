@@ -13,7 +13,8 @@ from helpers.config import get_settings
 app = FastAPI()
 
 # This event runs automatically when the FastAPI app starts.
-# We use it to connect to the MongoDB database before handling any requests.@app.on_event("startup")
+# We use it to connect to the MongoDB database before handling any requests.
+@app.on_event("startup")
 async def startup_db_client():
     """
     This function initializes the MongoDB connection when the app starts.
